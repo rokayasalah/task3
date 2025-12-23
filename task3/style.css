@@ -1,0 +1,93 @@
+*{
+    margin: 0%;padding: 0%;box-sizing: border-box;font-family: "Roboto";
+}
+.d-flex{display: flex;}
+.height{ height: 100vh;}
+.w-flex{flex-wrap: wrap;}
+.w-120{ width: 120px;}
+.w-328{ width: 328px;}
+.w-100{width: 100%;}
+.w-50{width: 50%;}
+.w-92{width: 92%;}
+.padding-4{padding: 4%;}
+.padding-1{padding: 1.5% 1.5%;}
+.padding-3-2{padding: 3% 2%;}
+.margin-lef-4{margin-left: 4%;}
+.margin-top-2{margin-top: 2%;}
+.color{color: #858585;}
+.lable-dff{display: block; font-size: 15px;font-weight: 500;}
+.border-input{border: 2px solid #858585;}
+.border-radius-5{border-radius: 5px;}
+.button1-color{color: #FF7008; background-color: white;}
+.button2-color{color: white;background-color: #FF7008;}
+.button1-2{border: 2px solid #FF7008; border-radius: 4px; padding: 1% 5%;font-weight: bolder;}
+.background-color{background-color: white;}
+.text-align-l{text-align: left;}
+.text-align-c{text-align: center;}
+.sidebar{
+  padding: 2% 0%;
+ background-color: #FFC297;
+  text-align: center;}
+.sidebar-icons{
+     height: 60vh;}
+.sidebar img{
+      width: 25%;}
+.logo img{
+ width: 40%;}
+.icon-sett {
+   margin-top: 100%;}
+.icon-sett img{
+   width: 45%;}
+.sidebar-setting{
+     border-right:1px solid #858585 ;
+      padding: 2% 1%;}
+.sidebar-setting span{
+    font-size: 20px;
+    font-weight: bolder;
+    vertical-align:top;
+     position: relative;
+    top: 1.5%;
+    left: 5%;}
+.sidebar-ul{
+ list-style: none; 
+height: 60vh;}
+.sidebar-ul i{
+padding: 8%; 
+position: relative;}
+.sidebar-ul a{
+   text-decoration: none; 
+    position: absolute;}
+.sidebar-ul img{
+ width: 8%; }
+ /* 3 */
+.profile{
+    padding: 1%;
+    width: calc(100% - 450px);}
+.active{
+direction: rtl;}
+.active img{
+ width: 2.5%;
+ margin: .5%;}
+ .container-profile {
+    width: 70%;
+   margin: 0% auto;}
+ .Edit-profile{
+  justify-content: space-between;}
+ .Edit-profile h2{
+   font-size: 30px;
+    font-weight: 600;
+    line-height: 100%;}
+ .Edit-profile img{
+  width: 12%;
+  margin-right: 3%;}
+.last{ margin-left: 15%;}
+.input-checked{
+    position: relative;}
+.childinput-checked{
+position: absolute;
+top:40%;
+left: 45%;}
+
+
+
+
